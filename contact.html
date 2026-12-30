@@ -19,13 +19,13 @@ html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 15px; line-height: 1.7; font-weight: 400; overflow-x: hidden; word-break: keep-all; overflow-wrap: break-word; }
 nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255,255,255,0.97); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border); height: 64px; }
 .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0 2.5rem; height: 100%; display: flex; align-items: center; justify-content: space-between; }
-.nav-left { display: flex; align-items: center; gap: 1rem; }
+.nav-left { display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
 .nav-logo { font-family: var(--font-serif); font-size: 20px; color: var(--text); text-decoration: none; }
 .nav-logo span { color: var(--accent); }
 .nav-divider { width: 1px; height: 22px; background: var(--border2); }
 .nav-yonsei { height: 36px; width: auto; object-fit: contain; }
-.nav-links { display: flex; gap: 2rem; list-style: none; }
-.nav-links a { font-size: 13px; font-weight: 500; color: var(--text2); text-decoration: none; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.2s; padding-bottom: 2px; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; }
+.nav-links a { white-space: nowrap; font-size: 13px; font-weight: 500; color: var(--text2); text-decoration: none; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.2s; padding-bottom: 2px; }
 .nav-links a:hover { color: var(--accent); }
 .nav-links a.active { color: var(--text); font-weight: 600; border-bottom: 1.5px solid var(--accent); }
 .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
@@ -48,11 +48,13 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
 .footer-nav-grid { display: grid; grid-template-columns: repeat(3, 100px); gap: 0.35rem 0; }
 .footer-nav-grid a { font-size: 13px; color: var(--text2); text-decoration: none; padding: 3px 0; display: block; transition: color 0.2s; }
 .footer-nav-grid a:hover { color: var(--accent); }
-@media (max-width: 860px) {
+@media (max-width: 1024px) {
   .nav-inner { padding: 0 1.5rem; }
   .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: #fff; padding: 1rem 1.5rem 2rem; border-bottom: 0.5px solid var(--border); gap: 1.2rem; }
   .nav-links.open { display: flex; }
   .nav-toggle { display: block; }
+}
+@media (max-width: 860px) {
   .page-hero { padding: 3rem 0 2rem; }
   .page-hero-inner { padding: 0 1.5rem; }
   .page-body { padding: 2.5rem 1.5rem; }
@@ -94,7 +96,9 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
       <li><a href="index.html">Home</a></li>
       <li><a href="professor.html">Professor</a></li>
       <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html">Projects</a></li>
       <li><a href="members.html">Members</a></li>
+      <li><a href="board.html">Board</a></li>
       <li><a href="contact.html" class="active">Contact</a></li>
     </ul>
     <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
