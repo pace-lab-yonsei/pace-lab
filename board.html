@@ -73,6 +73,8 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
 .gallery-frame { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; background: var(--bg2); border: 0.5px solid var(--border); }
 .gallery-photo { display: block; width: 100%; height: 100%; }
 .gallery-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.gallery-contain .gallery-frame { background: #fff; }
+.gallery-contain .gallery-photo img { object-fit: contain; }
 .gallery-arrow { position: absolute; z-index: 2; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; display: grid; place-items: center; border: 0.5px solid rgba(255,255,255,0.65); border-radius: 50%; background: rgba(255,255,255,0.88); color: var(--text); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.2s, background 0.2s; }
 .gallery-arrow::after { content: ''; width: 8px; height: 8px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); margin-right: 3px; }
 .gallery-arrow.prev { left: 10px; }
@@ -118,6 +120,33 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
   <div class="page-body">
     <section class="gallery-section" aria-labelledby="gallery-2026">
       <h2 class="gallery-year" id="gallery-2026">2026</h2>
+      <section class="gallery-month-section" aria-labelledby="gallery-2026-12">
+        <h3 class="gallery-month" id="gallery-2026-12">12월</h3>
+        <div class="gallery-grid">
+          <article class="gallery-event" data-photos='["images/BOARD/2026/SBS_seminar_01.jpg","images/BOARD/2026/SBS_seminar_02.jpg","images/BOARD/2026/SBS_seminar_03.jpg","images/BOARD/2026/SBS_seminar_04.jpg"]'>
+            <div class="gallery-frame" role="group" aria-label="SBS D포럼 세미나 토론 사진 모음">
+              <a class="gallery-photo" href="images/BOARD/2026/SBS_seminar_01.jpg" target="_blank" rel="noopener" aria-label="SBS D포럼 세미나 토론 사진 원본 보기">
+                <img src="images/BOARD/2026/SBS_seminar_01.jpg" alt="SBS D포럼 세미나 토론 사진 1">
+              </a>
+              <button class="gallery-arrow prev" type="button" aria-label="이전 사진"></button>
+              <button class="gallery-arrow next" type="button" aria-label="다음 사진"></button>
+            </div>
+            <div class="gallery-dots" role="group" aria-label="사진 선택"></div>
+            <h4 class="gallery-title">SBS D포럼 세미나 토론</h4>
+          </article>
+          <article class="gallery-event gallery-contain" data-photos='["images/BOARD/2026/year-end-party_01.jpg","images/BOARD/2026/year-end-party_02.jpg"]'>
+            <div class="gallery-frame" role="group" aria-label="연구실 송년회🎄 사진 모음">
+              <a class="gallery-photo" href="images/BOARD/2026/year-end-party_01.jpg" target="_blank" rel="noopener" aria-label="연구실 송년회🎄 사진 원본 보기">
+                <img src="images/BOARD/2026/year-end-party_01.jpg" alt="연구실 송년회🎄 사진 1">
+              </a>
+              <button class="gallery-arrow prev" type="button" aria-label="이전 사진"></button>
+              <button class="gallery-arrow next" type="button" aria-label="다음 사진"></button>
+            </div>
+            <div class="gallery-dots" role="group" aria-label="사진 선택"></div>
+            <h4 class="gallery-title">연구실 송년회🎄</h4>
+          </article>
+        </div>
+      </section>
       <section class="gallery-month-section" aria-labelledby="gallery-2026-11">
         <h3 class="gallery-month" id="gallery-2026-11">11월</h3>
         <div class="gallery-grid">
