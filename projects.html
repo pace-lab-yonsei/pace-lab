@@ -64,6 +64,28 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
 }
 .fade-in { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
 .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+.project-section + .project-section { margin-top: 4.5rem; }
+.project-section .section-label { display: flex; align-items: center; gap: 8px; margin-bottom: 0; }
+.project-section .section-label::before { content: '●'; font-size: 8px; }
+.project-item { padding: 1.3rem 0; border-bottom: 0.5px solid var(--border); }
+.project-item:last-child { border-bottom: none; padding-bottom: 0; }
+.project-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 0.45rem; }
+.project-name { font-size: 17px; font-weight: 600; line-height: 1.45; color: var(--text); }
+.project-period { font-size: 13px; font-weight: 500; color: var(--accent); white-space: nowrap; }
+.project-topics { list-style: disc outside; padding-left: 1.15rem; font-size: 14px; color: var(--text2); line-height: 1.75; }
+.project-topics li + li { margin-top: 0.2rem; }
+.project-topics li::marker { color: var(--text3); font-size: 0.8em; }
+@media (max-width: 560px) {
+  .project-section + .project-section { margin-top: 3.5rem; }
+  .project-name { font-size: 16px; }
+  .project-heading { gap: 0.75rem; }
+  .project-period { font-size: 12px; }
+}
+
+.project-report-link { display: inline-block; margin-left: 0.55rem; color: var(--accent); font-size: 12px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.project-report-link:hover, .project-report-link:focus-visible { text-decoration: underline; }
+.project-report-link span { font-size: 11px; }
 </style>
 </head>
 <body>
@@ -88,7 +110,51 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
 </nav>
 <div class="page-wrap">
   <div class="page-hero"><div class="page-hero-inner"><h1 class="page-title">Projects</h1></div></div>
-  <div class="page-body"></div>
+  <main class="page-body">
+    <section class="project-section" aria-labelledby="industry-collaboration">
+      <h2 class="section-label" id="industry-collaboration">Industry Collaboration</h2>
+      <article class="project-item">
+        <div class="project-heading">
+          <h3 class="project-name">NAVER</h3>
+          <span class="project-period">2026</span>
+        </div>
+        <ul class="project-topics">
+          <li>D-커머스 리포트 <a class="project-report-link" href="https://www.navercorp.com/media/naverReportsDetail?seq=10034695" target="_blank" rel="noopener noreferrer" aria-label="View D-커머스 리포트 (새 창)">View Report <span aria-hidden="true">↗</span></a></li>
+          <li>AI 검색 요약 설계</li>
+        </ul>
+      </article>
+      <article class="project-item">
+        <div class="project-heading">
+          <h3 class="project-name">LG U+</h3>
+          <span class="project-period">2026</span>
+        </div>
+        <ul class="project-topics">
+          <li>IPTV 콘텐츠 평가 및 UX 설계</li>
+        </ul>
+      </article>
+    </section>
+    <section class="project-section" aria-labelledby="policy-public-research">
+      <h2 class="section-label" id="policy-public-research">Policy &amp; Public Research</h2>
+      <article class="project-item">
+        <div class="project-heading">
+          <h3 class="project-name">NRF SSK</h3>
+          <span class="project-period">2026–2029</span>
+        </div>
+        <ul class="project-topics">
+          <li>AI·데이터와 기후산업 선순환</li>
+        </ul>
+      </article>
+      <article class="project-item">
+        <div class="project-heading">
+          <h3 class="project-name">연세 미래선도연구</h3>
+          <span class="project-period">2026–2029</span>
+        </div>
+        <ul class="project-topics">
+          <li>AI 기반 콘텐츠 생성 기술이 디지털 플랫폼 생태계에 미치는 영향</li>
+        </ul>
+      </article>
+    </section>
+  </main>
 </div>
 <footer>
   <div class="footer-inner">
