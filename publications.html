@@ -69,6 +69,7 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
 .pub-filter-btn:hover, .pub-filter-btn.active { background: var(--accent2); border-color: rgba(42,100,150,0.3); color: var(--accent); }
 .pub-section-title { font-family: var(--font-serif); font-size: 1.5rem; color: var(--text); font-weight: 400; padding: 2rem 0 1rem; border-top: 2px solid var(--accent); margin-top: 2rem; }
 .pub-section-title:first-of-type { margin-top: 0; }
+.pub-selected { font-family: var(--font-sans); font-size: 0.75rem; font-weight: 400; color: var(--text3); white-space: nowrap; margin-left: 0.18rem; }
 .pub-item { padding: 1.25rem 0; border-bottom: 0.5px solid var(--border); display: grid; grid-template-columns: 56px 1fr; gap: 1.25rem; align-items: start; transition: background 0.15s; }
 .pub-item:first-child { border-top: 0.5px solid var(--border); }
 .pub-item:hover { background: var(--bg2); margin: 0 -1rem; padding-left: 1rem; padding-right: 1rem; }
@@ -109,7 +110,7 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
       <button class="pub-filter-btn" onclick="filterPubs('domestic',this)">Domestic</button>
     </div>
     <div class="pub-list" id="pubList">
-      <div class="pub-section-title" data-type="intl">International Journal</div>
+      <div class="pub-section-title" data-type="intl">International Journal <span class="pub-selected">(Selected)</span></div>
       <div class="pub-item" data-type="intl"><div class="pub-year">2026</div><div><div class="pub-title">Innovation governance after the state: Capital concentration in the US commercial space industry</div><div class="pub-authors">Gang, K. W., &amp; Choi, B.</div><div class="pub-journal">Technology in Society, 103565</div></div></div>
       <div class="pub-item" data-type="intl"><div class="pub-year">2026</div><div><div class="pub-title">The mission trap: government dependence and two paths of technology commercialization in aerospace and defense ventures</div><div class="pub-authors">Gang, K. W., &amp; Choi, B.</div><div class="pub-journal">The Journal of Technology Transfer, 1-26</div></div></div>
       <div class="pub-item" data-type="intl"><div class="pub-year">2026</div><div><div class="pub-title">AI maturity and firm performance: integrating organizational, technological and business model dimensions</div><div class="pub-authors">Gang, K. W., Choi, B., &amp; Kim, G.</div><div class="pub-journal">Journal of Enterprise Information Management, 1-28</div></div></div>
@@ -129,7 +130,7 @@ footer { border-top: 0.5px solid var(--border); padding: 3rem 0; background: var
       <div class="pub-item" data-type="intl"><div class="pub-year">2016</div><div><div class="pub-title">Donation via Mobile Applications: A Study of the Factors Affecting Mobile Donation Application Use</div><div class="pub-authors">Choi, B., &amp; Kim, M.</div><div class="pub-journal">International Journal of Human-Computer Interaction, 32(12), 967-974</div></div></div>
       <div class="pub-item" data-type="intl"><div class="pub-year">2016</div><div><div class="pub-title">The Effects of Second-Screen Viewing and the Goal Congruency of Supplementary Content on User Perceptions</div><div class="pub-authors">Choi, B., &amp; Jung, Y.</div><div class="pub-journal">Computers in Human Behavior, 64, 347-354</div></div></div>
       <div class="pub-item" data-type="intl"><div class="pub-year">2016</div><div><div class="pub-title">Consumer Valuation of the Wearables: The Case of Smartwatches</div><div class="pub-authors">Jung, Y., Kim, S., &amp; Choi, B.</div><div class="pub-journal">Computers in Human Behavior, 63, 899-905</div></div></div>
-      <div class="pub-section-title" data-type="domestic">Domestic Journal</div>
+      <div class="pub-section-title" data-type="domestic">Domestic Journal <span class="pub-selected">(Selected)</span></div>
       <div class="pub-item" data-type="domestic"><div class="pub-year">2026</div><div><div class="pub-title">AI 도입 이후의 실행 제약: 대기업과 중소기업의 비교사례연구</div><div class="pub-authors">나소희, &amp; 최보름</div><div class="pub-journal">한국혁신학회지, 21(4), 465-489</div></div></div>
       <div class="pub-item" data-type="domestic"><div class="pub-year">2026</div><div><div class="pub-title">How AR-Enabled Consumer Participation Drives Consumer Intentions: Co-Creation or Self-Determination?</div><div class="pub-authors">Whang, J., Song, J. H., &amp; Choi, B.</div><div class="pub-journal">Korean Management Review, 55(5), 2047-2078</div></div></div>
       <div class="pub-item" data-type="domestic"><div class="pub-year">2025</div><div><div class="pub-title">g-DMR 토픽 모델링을 활용한 웹툰 연구 동향</div><div class="pub-authors">조윤효, &amp; 최보름</div><div class="pub-journal">한국콘텐츠학회논문지, 25(10), 17-29</div></div></div>
